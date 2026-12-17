@@ -8,6 +8,26 @@ PostgreSQL + EF Core · Clean Architecture (CQRS/MediatR) · JWT-аутенти�
 
 ---
 
+## Интерфейс
+
+### Каталог объявлений
+
+![Каталог объявлений](docs/screenshots/feed.png)
+
+### Детальная страница объявления
+
+![Детальная страница объявления](docs/screenshots/sale-details.png)
+
+### Чат с продавцом
+
+![Чат с продавцом](docs/screenshots/sale2-chat.png)
+
+### Детали объявления владельца
+
+![Детали объявления владельца](docs/screenshots/sale2-details.png)
+
+---
+
 ## Требования к окружению
 
 - [.NET SDK 9](https://dotnet.microsoft.com/download)
@@ -127,21 +147,3 @@ ResalePlatform/
 
 ---
 
-## Статус
-
-Проект в разработке. Готово:
-
-- [x] Каркас: Clean Architecture (backend) + React/Tailwind (frontend)
-- [x] Модель данных и первая миграция
-- [x] Аутентификация: регистрация / вход / JWT + refresh-токены с ротацией
-- [x] Категории (CRUD + seed дерева)
-- [x] Объявления (CRUD, редактирование, проверка владельца)
-- [x] Загрузка фото (обложка, галерея)
-- [x] Каталог: поиск, фильтры, сортировка, пагинация
-- [x] Избранное
-- [x] Сообщения (чат, realtime через SignalR)
-- [x] Админ-панель (пользователи, категории, объявления)
-- [x] Интеграционные тесты (Testcontainers + WebApplicationFactory)
-- [x] Docker (полный стек) + CI (GitHub Actions)
-
-Подробности — в [REQUIREMENTS.md](REQUIREMENTS.md).
